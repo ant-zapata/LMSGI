@@ -1,0 +1,153 @@
+@font-face {
+    font-family: Roboto;
+    src: url('Roboto-Regular.ttf');
+}
+
+* {
+    font-family: Roboto;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100%;
+}
+/* HEADER aquí se define este elemento como contenedor FLEX con sus elementos*/
+header {
+    padding: 15px;
+    color: rgb(245, 61, 61);
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+header h1 {
+    font-size: 2em;
+    letter-spacing: 0.5em;
+    margin: 0;
+    padding: 0;
+    text-shadow: 0px 0px 4px gray;
+ 
+}
+
+header p{
+    margin: 0;
+    font-size: 1em;
+    letter-spacing: 0.25em;
+    text-shadow: 0px 0px 4px gray;
+}
+
+nav a {
+    margin: 0;
+    padding: 0;
+    margin-right: 20px;
+    color: rgb(245, 61, 61);
+    text-decoration: none;  
+}
+
+nav img{
+    width: 20px;
+    
+}
+
+nav a:hover, nav img:hover {
+    opacity: 0.8;
+}
+/*FIN DEL HEADER*/
+
+/*SECTION Aquí definimos este contenedor principal que sera un GRID*/
+section {
+    
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    grid-template-rows: repeat(5, auto);
+}
+
+.banner-image1{
+/* La primera imagen de "pantalones"*/
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    
+}
+
+
+.banner1{
+/*El banner de texto de PANTALONES, tiene un h1 un h2 y un p que se definen más abajo*/
+    grid-column: 3 / 5;
+    grid-row: 1 / 2;
+}
+
+.banner-image2{
+/* La segunda imagen de "chaquetas"*/ 
+    grid-column: 4 / 6;
+    grid-row: 2 / 3;
+}
+
+.banner2{
+/*El banner de texto de CHAQUETAS, tiene un h1 un h2 y un p que se definen más abajo*/
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+}
+
+.banner1 h1, .banner2 h1{
+    
+}
+
+.banner1 h2, .banner2 h2{
+    
+}
+
+.imgBanner {
+/*Aquí debes fijar el tamaño de las imagenes grandes de los banners principales*/
+    width: 100%;   
+}
+
+.imgBanner:hover {
+/*Por si quieres dar efecto sombra a las imagenes al pasar por encima*/
+    
+}
+
+article{
+/* Aquí están los articulos que poseen una imagen y dos p
+Si colocas bien los otros elementos del grid, no será necesario poner su colocación, ya que se ponen por defecto.
+Por eso se han introdudido elementos vacíos en el grid*/
+    text-align: center;
+}
+
+article img{
+  width: 60%;  
+}
+article img:hover{
+    /*Por si quieres dar un efecto al pasar por encima de estas imágenes*/
+}
+
+.precio {
+    color: rgb(245, 61, 61);  
+}
+
+footer {
+/*Aquí se define el footer que lo tienes que colocar como elemento del grid y a su vez como contenedor FLEX,
+donde se distribuyen los enlaces del menú final*/
+    background-color: rgb(71, 71, 71);
+    padding: 2em;
+    box-shadow: 0px 0px 10px black;
+    grid-column: 1 / 6;
+    grid-row: 5 / 6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1em;
+}
+
+footer a:hover {
+    
+}

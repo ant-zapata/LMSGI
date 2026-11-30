@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Photo Library</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h1 class="app-title">Photo Library</h1>
+            
+            <div class="search-container">
+                <input class="search-input" placeholder="Search" type="text"/>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a class="nav-item" href="#">Album 01</a></li>
+                    <li><a class="nav-item" href="#">Album 02</a></li>
+                    <li><a class="nav-item" href="#">Album 03</a></li>
+                    <li><a class="nav-item active" href="#">Squirrels</a></li>
+                    <li><a class="nav-item" href="#">Acorns</a></li>
+                    <li><a class="nav-item" href="#">The Beach</a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <main class="main-content">
+            <section class="gallery-section">
+                <div class="toolbar">
+                    <span class="material-icons icon-btn">apps</span>
+                    <span class="material-icons icon-btn">list</span>
+                    <span class="material-icons icon-btn">grid_view</span>
+                </div>
+
+                <div class="photo-grid">
+                    <img src="images/unnamed.png" alt="Icon of a horse" class="photo-card"/>
+                    <img src="images/unnamed (1).png" alt="Icon of a tent" class="photo-card"/>
+                    <img src="images/unnamed (2).png" alt="Icon of a mountain" class="photo-card"/>
+                    <img src="images/unnamed (3).png" alt="Icon of a squirrel" class="photo-card selected"/>
+                    <img src="images/unnamed (4).png" alt="Icon of wavy lines" class="photo-card"/>
+                    <img src="images/unnamed (5).png" alt="Icon of a bird" class="photo-card"/>
+                    <img src="images/unnamed (6).png" alt="Icon of a tree" class="photo-card"/>
+                    <img src="images/unnamed (7).png" alt="Icon of swirls" class="photo-card"/>
+                    <img src="images/unnamed (8).png" alt="Icon of wavy lines" class="photo-card"/>
+                    <img src="images/unnamed (9).png" alt="Icon of waves" class="photo-card"/>
+                    <img src="images/unnamed (10).png" alt="Icon of an apple" class="photo-card"/>
+                    <img src="images/unnamed (11).png" alt="Icon of curves" class="photo-card"/>
+                    <img src="images/unnamed (12).png" alt="Icon of a leaf" class="photo-card"/>
+                    <img src="images/unnamed (13).png" alt="Icon of a cat" class="photo-card"/>
+                    <img src="images/unnamed (14).png" alt="Icon of geometric shapes" class="photo-card"/>
+                    <img src="images/unnamed (15).png" alt="Icon of a scribble" class="photo-card"/>
+                    <img src="images/unnamed (16).png" alt="Icon of a pear" class="photo-card"/>
+                    <img src="images/unnamed (17).png" alt="Icon of a dog" class="photo-card"/>
+                    <img src="images/unnamed (18).png" alt="Icon of a flower" class="photo-card"/>
+                    <div class="photo-card placeholder"></div>
+                    <img src="images/unnamed (19).png" alt="Icon of diagonal lines" class="photo-card"/>
+                    <div class="photo-card placeholder"></div>
+                    <img src="images/unnamed (22).png" alt="Icon of a sun" class="photo-card"/>
+                    <div class="photo-card placeholder"></div>
+                    <div class="photo-card placeholder"></div>
+                </div>
+            </section>     
+        </main>
+        <aside class="details-sidebar">
+                <div class="detail-preview">
+                    <img src="images/unnamed (20).png" alt="Detailed view of a squirrel" class="preview-image"/>
+                </div>
+                
+                <div class="tabs">
+                    <div class="tab-btn active">Details</div>
+                    <div class="tab-btn">Content</div>
+                    <div class="tab-btn">Colors</div>
+                </div>
+
+                <div class="metadata">
+                    <h3 class="meta-label">File Name</h3>
+                    <p class="meta-value">squirrel_image_01.jpg</p>
+
+                    <h3 class="meta-label">Date Taken</h3>
+                    <p class="meta-value">October 26, 2023</p>
+
+                    <h3 class="meta-label">Dimensions</h3>
+                    <p class="meta-value">3024 x 4032</p>
+
+                    <h3 class="meta-label">Size</h3>
+                    <p class="meta-value">2.5 MB</p>
+
+                    <h3 class="meta-label">Dominant Colors</h3>
+                    <div class="color-palette">
+                        <div class="color-dot" style="background-color: #a16207;" title="Brown"></div>
+                        <div class="color-dot" style="background-color: #6b7280;" title="Gray"></div>
+                        <div class="color-dot" style="background-color: #16a34a;" title="Green"></div>
+                        <div class="color-dot" style="background-color: #d1d5db;" title="Light Gray"></div>
+                        <div class="color-dot" style="background-color: #fb923c;" title="Orange"></div>
+                    </div>
+                </div>
+        </aside>
+    </div>
+</body>
+</html>
